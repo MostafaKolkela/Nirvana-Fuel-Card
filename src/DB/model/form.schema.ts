@@ -12,7 +12,7 @@ export class Form {
   lastName: string;
 
   @Prop({ type: String, required: true, unique: true })
-  lastName: string;
+  phone: string;
 
   @Prop({ type: String, required: true})
   companyName: string;
